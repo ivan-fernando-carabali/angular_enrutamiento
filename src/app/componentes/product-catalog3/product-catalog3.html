@@ -1,0 +1,13 @@
+<h2>Catálogo - {{ categoria }}</h2>
+
+<nav>
+  <a routerLink="/productos/todo">Todos</a> |
+  <a routerLink="/productos/ropa">Ropa</a> |
+  <a routerLink="/productos/tecnologia">Tecnología</a>
+</nav>
+
+<ul>
+  <li *ngFor="let producto of productosFiltrados">
+    {{ producto.nombre }}
+  </li>
+</ul>

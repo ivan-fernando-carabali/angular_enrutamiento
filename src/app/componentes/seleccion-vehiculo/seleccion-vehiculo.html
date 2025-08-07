@@ -1,0 +1,6 @@
+<h2>Consulta de Vehículos</h2>
+<select [(ngModel)]="placaSeleccionada">
+  <option value="">-- Selecciona una placa --</option>
+  <option *ngFor="let placa of placas" [value]="placa">{{ placa }}</option>
+</select>
+<button (click)="consultarVehiculo()">Consultar</button>

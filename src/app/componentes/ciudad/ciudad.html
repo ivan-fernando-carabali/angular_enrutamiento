@@ -1,0 +1,10 @@
+<h2>Ciudad</h2>
+
+<div *ngIf="ciudad">
+  <p><strong>Nombre:</strong> {{ ciudad.nombre }}</p>
+  <p *ngIf="!modoCompacto"><strong>Población:</strong> {{ ciudad.poblacion }}</p>
+</div>
+
+<div *ngIf="!ciudad">
+  <p>Ciudad no encontrada</p>
+</div>

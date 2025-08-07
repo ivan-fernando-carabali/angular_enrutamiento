@@ -1,0 +1,8 @@
+<h2>Detalle del Usuario</h2>
+
+<div *ngIf="user">
+  <p><strong>Nombre:</strong> {{ user.nombre }}</p>
+  <p><strong>Correo:</strong> {{ user.correo }}</p>
+</div>
+
+<a routerLink="/">Volver</a>

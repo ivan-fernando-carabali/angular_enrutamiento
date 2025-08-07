@@ -1,0 +1,6 @@
+<h2>Lista de Usuarios</h2>
+<ul>
+  <li *ngFor="let user of users">
+    <a [routerLink]="['/usuarios', user.id]">{{ user.nombre }}</a>
+  </li>
+</ul>

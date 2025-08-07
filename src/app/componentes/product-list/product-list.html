@@ -1,0 +1,7 @@
+<h2>Lista de Productos</h2>
+<ul>
+  <li *ngFor="let producto of productos">
+    <a [routerLink]="['/producto', producto.id]">{{ producto.nombre }}</a>
+  </li>
+</ul>
+<router-outlet></router-outlet>

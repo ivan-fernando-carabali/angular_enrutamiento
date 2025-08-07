@@ -1,0 +1,11 @@
+<h2>Detalle del Producto</h2>
+
+<div *ngIf="producto">
+  <p><strong>Código:</strong> {{ producto.codigo }}</p>
+  <p><strong>Nombre:</strong> {{ producto.nombre }}</p>
+  <p><strong>Precio:</strong> ${{ producto.precio }}</p>
+</div>
+
+<a routerLink="/">Volver</a>
+
+
